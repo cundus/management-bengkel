@@ -1,4 +1,4 @@
-﻿node_modules/
+node_modules/
 .next/
 out/
 .vercel/
@@ -13,6 +13,7 @@ data/*.db
 data/*.db-shm
 data/*.db-wal
 *.log
+backup-*.json
 test-results/
 playwright-report/
 screenshots/
